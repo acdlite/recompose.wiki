@@ -1,0 +1,9 @@
+If you use Recompose, don't be shy – [edit this page!](https://github.com/acdlite/recompose/wiki/Sites-Using-Recompose/_edit)
+
+### Organizations
+* [Megalytic](https://megalytic.com) - Faster, more insightful and better looking analytics reports.
+
+### Projects
+
+* [revue](https://github.com/istarkov/revue) - Code presentation-review tool
+* [google-map-thousands-markers](https://github.com/istarkov/google-map-thousands-markers) - How to draw thousands markers, clustering example for google-map-react
