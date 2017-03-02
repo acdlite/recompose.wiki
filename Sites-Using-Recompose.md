@@ -3,6 +3,7 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 ### Organizations
 * [Megalytic](https://megalytic.com) - Faster, more insightful and better looking analytics reports.
 * [MediaTek Labs](https://labs.mediatek.com) - An IoT developer program that provides all the tools and resources to make your IoT and wearable idea a reality.
+* [Quipper](https://www.quipper.com/) - An online learning platform that engages students in learning and supports teachers in class management.
 
 ### Projects
 
