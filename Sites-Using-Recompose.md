@@ -4,7 +4,7 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [Megalytic](https://megalytic.com) - Faster, more insightful and better looking analytics reports.
 * [MediaTek Labs](https://labs.mediatek.com) - An IoT developer program that provides all the tools and resources to make your IoT and wearable idea a reality.
 * [Quipper](https://www.quipper.com/) - An online learning platform that engages students in learning and supports teachers in class management.
-* [Kroger Technology](https://www.bakersplus.com) - The nation's largest grocery store. Online grocery shopping.
+* [Kroger Technology](https://www.bakersplus.com) - The largest grocery company in the US. Personalized online grocery shopping, coupons, weekly ads, recipes and pharmacy. 
 * [MapD] (https://www.mapd.com/) - The world's fastest database and visual analytics platform.
 
 ### Projects
