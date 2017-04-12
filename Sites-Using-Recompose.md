@@ -7,6 +7,7 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [Kroger Technology](https://www.bakersplus.com) - The largest grocery company in the US. Personalized online grocery shopping, coupons, weekly ads, recipes and pharmacy. 
 * [MapD](https://www.mapd.com/) - The world's fastest database and visual analytics platform.
 * [Ontario Research for Cancer Research](https://oicr.on.ca/) - Cancer Research  
+* [Notarize](https://www.notarize.com) - Notarize your documents online. Anytime.
 
 ### Projects
 
