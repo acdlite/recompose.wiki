@@ -6,8 +6,10 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [Quipper](https://www.quipper.com/) - An online learning platform that engages students in learning and supports teachers in class management.
 * [Kroger Technology](https://www.bakersplus.com) - The largest grocery company in the US. Personalized online grocery shopping, coupons, weekly ads, recipes and pharmacy. 
 * [MapD](https://www.mapd.com/) - The world's fastest database and visual analytics platform.
+* [Ontario Research for Cancer Research](https://oicr.on.ca/) - Cancer Research  
 
 ### Projects
 
 * [revue](https://github.com/istarkov/revue) - Code presentation-review tool
 * [google-map-thousands-markers](https://github.com/istarkov/google-map-thousands-markers) - How to draw thousands markers, clustering example for google-map-react
+* [NCI-GDC Portal UI](https://github.com/NCI-GDC/portal-ui) - Data portal for genomic data
