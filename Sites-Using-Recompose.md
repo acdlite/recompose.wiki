@@ -15,4 +15,4 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [revue](https://github.com/istarkov/revue) - Code presentation-review tool
 * [google-map-thousands-markers](https://github.com/istarkov/google-map-thousands-markers) - How to draw thousands markers, clustering example for google-map-react
 * [NCI-GDC Portal UI](https://github.com/NCI-GDC/portal-ui) - Data portal for genomic data
-* [mcs-lite](https://github.com/MCS-Lite/mcs-lite) - An Internet of Things service platform, which can be quickly built and get started with.
+* [mcs-lite](https://github.com/MCS-Lite/mcs-lite) - An on-premises Internet of Things cloud platform, which can be quickly built and get started with.
