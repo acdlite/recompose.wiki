@@ -11,7 +11,7 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [Workpop](https://www.workpop.com) - Helping everyone find a job they love.
 * [Blendle](https://www.blendle.com) - Discover the world's best journalism
 * [CodeBrahma](https://codebrahma.com/) - Creating Premium web and mobile apps using React JS.
-
+* [Patreon](https://patreon.com/) - Membership platform for getting creators paid.
 ### Projects
 
 * [revue](https://github.com/istarkov/revue) - Code presentation-review tool
