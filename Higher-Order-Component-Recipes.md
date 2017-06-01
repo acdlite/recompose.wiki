@@ -1,5 +1,3 @@
-## Higher Order Component Recipes
-
 ### Write a Higher Order Component from Scratch
 It's good to understand how to write your own HOC without recompose so you understand how Recompose can help reduce boilerplate. This example does not use Recompose to create two HOCs.
 [See it in Plunkr](https://plnkr.co/edit/tDgKaMwVJvhJFuEUuql1?p=preview)
