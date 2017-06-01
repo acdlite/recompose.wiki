@@ -1,4 +1,4 @@
-## Common Higher Order Component Recipes
+## Higher Order Component Recipes
 
 ### Write a Higher Order Component from Scratch
 It's good to understand how to write your own HOC without recompose so you understand how Recompose can help reduce boilerplate. This example does not use Recompose to create two HOCs.
@@ -34,6 +34,7 @@ const App = () =>
     <User3 name="Steve" />
   </div>;
 ```
+by [@kindberg](https://github.com/timkindberg)
 
 ### Mix HOC from Various Libraries
 Use `compose` to mix and match HOC from recompose and other libraries such as redux' `connect` HOC. 
@@ -60,6 +61,7 @@ const User = enhance(({ name, status, dispatch }) =>
   </div>
 );
 ```
+by [@kindberg](https://github.com/timkindberg)
 
 ### Reusable `withToggle` HOC
 Can help with interactions that require a simple show/hide such as tooltips, dropdowns, expandable menus, etc. 
@@ -108,12 +110,204 @@ const App = () =>
   <div>
     <User name="Tim" status="active" />
   </div>;
-
-ReactDOM.render(
-  <App />,
-  document.getElementById('main')
-);
 ```
+by [@kindberg](https://github.com/timkindberg)
 
-> Recipes taken from @kindberg's Egghead.io course
+And again but using `withReducer` helper [See it in Plunkr](https://plnkr.co/edit/kBlBDn5w4ZghEwTAH2kZ?p=preview)
+```js
+const { Component } = React;
+const { compose, withReducer, withHandlers } = Recompose;
 
+const withToggle = compose(
+  withReducer('toggledOn', 'dispatch', (state, action) => {
+    switch(action.type) {
+      case 'SHOW':
+        return true;
+      case 'HIDE':
+        return false;
+      case 'TOGGLE':
+        return !state;
+      default:
+        return state;
+    }
+  }, false),
+  withHandlers({
+    show: ({ dispatch }) => (e) => dispatch({ type: 'SHOW' }),
+    hide: ({ dispatch }) => (e) => dispatch({ type: 'HIDE' }),
+    toggle: ({ dispatch }) => (e) => dispatch({ type: 'TOGGLE' })
+  })
+);
+
+// Everything else is the same...
+```
+by [@kindberg](https://github.com/timkindberg)
+
+### Perform a Tranformation on a Prop Before the Component Receives it
+In this example we take a flexible and generic UserList component and we populate it with specific users three ways to form three specific components that will filter out only the users that the component is meant to show. [See it in Plunkr](https://plnkr.co/edit/Giqd78ddoHM1G3xpC7qU?p=preview)
+```js
+const { Component } = React;
+const { mapProps } = Recompose;
+
+const User = ({ name, status }) =>
+  <div className="User">{ name }—{ status }</div>;
+
+const UserList = ({ users, status }) =>
+  <div className="UserList">
+    <h3>{ status } users</h3>
+    { users && users.map((user) => <User {...user} />) }
+  </div>;
+
+const users = [
+  { name: "Tim", status: 'active' },
+  { name: "Bob", status: 'active' },
+  { name: "Joe", status: 'active' },
+  { name: "Jim", status: 'inactive' },
+];
+
+const filterByStatus = (status) => mapProps(
+  ({ users }) => ({
+    status,
+    users: users.filter(u => u.status === status)
+  })
+);
+
+const ActiveUsers = filterByStatus('active')(UserList);
+const InactiveUsers = filterByStatus('inactive')(UserList);
+const PendingUsers = filterByStatus('pending')(UserList);
+
+const App = () =>
+  <div className="App">
+    <ActiveUsers users={ users } />
+    <InactiveUsers users={ users } />
+    <PendingUsers users={ users } />
+  </div>;
+```
+by [@kindberg](https://github.com/timkindberg)
+
+### Create Specific Components Based on Generic Components
+It can be helpful to save a certain configuration of props into a pre-configured component. [See it in Plunkr](https://plnkr.co/edit/xSEEJFN24taGRci2htek?p=preview)
+```js
+const { Component } = React;
+const { withProps } = Recompose;
+
+const HomeLink = withProps(({ query }) => ({ href: '#/?query=' + query }))('a');
+const ProductsLink = withProps({ href: '#/products' })('a');
+const CheckoutLink = withProps({ href: '#/checkout' })('a');
+
+const App = () =>
+  <div className="App">
+    <header>
+      <HomeLink query="logo">Logo</HomeLink>
+    </header>
+    <nav>
+      <HomeLink>Home</HomeLink>
+      <ProductsLink>Products</ProductsLink>
+      <CheckoutLink>Checkout</CheckoutLink>
+    </nav>
+  </div>;
+```
+by [@kindberg](https://github.com/timkindberg)
+
+### Show a Spinner While a Component is Loading
+Pretty self explanatory :) [See it in Plunkr](https://plnkr.co/edit/5PIS70btK9iLP4i7MUNe?p=preview)
+```js
+const { Component } = React;
+const { compose, lifecycle, branch, renderComponent } = Recompose;
+
+const withUserData = lifecycle({
+  state: { loading: true },
+  componentDidMount() {
+    fetchData().then((data) =>
+      this.setState({ loading: false, ...data }));
+  }
+});
+
+const Spinner = () =>
+  <div className="Spinner">
+    <div className="loader">Loading...</div>
+  </div>;
+
+const isLoading = ({ loading }) => loading;
+
+const withSpinnerWhileLoading = branch(
+  isLoading,
+  renderComponent(Spinner)
+);
+
+const enhance = compose(
+  withUserData,
+  withSpinnerWhileLoading
+);
+
+const User = enhance(({ name, status }) =>
+  <div className="User">{ name }—{ status }</div>
+);
+
+const App = () =>
+  <div>
+    <User />
+  </div>;
+```
+by [@kindberg](https://github.com/timkindberg)
+
+### Show Error Messages based on Non-Optimal States 
+The idea here is that your components could contain only the "happy path" rendering logic. All other unhappy states—loading, insufficient data, no results, errors—could be handled via a `nonOptimalStates` HOC. [See it in Plunkr](https://plnkr.co/edit/6jyMhNXx4Krtvvi99hzf?p=preview)
+```js
+const { Component } = React;
+const { compose, lifecycle, branch, renderComponent } = Recompose;
+
+const User = ({ name, status }) =>
+  <div className="User">{ name }—{ status }</div>;
+
+const withUserData = lifecycle({
+  componentDidMount() {
+    fetchData().then(
+      (users) => this.setState({ users }),
+      (error) => this.setState({ error })
+    );
+  }
+});
+
+const UNAUTHENTICATED = 401;
+const UNAUTHORIZED = 403;
+const errorMsgs = {
+  [UNAUTHENTICATED]: 'Not Authenticated!',
+  [UNAUTHORIZED]: 'Not Authorized!',
+};
+
+const AuthError = ({ error }) =>
+  error.statusCode &&
+    <div className="Error">{ errorMsgs[error.statusCode] }</div>;
+
+const NoUsersMessage = () =>
+  <div>There are no users to display</div>;
+
+const hasErrorCode = ({ error }) => error && error.statusCode;
+const hasNoUsers = ({ users }) => users && users.length === 0;
+
+const nonOptimalStates = (states) =>
+  compose(...states.map(state =>
+    branch(state.when, renderComponent(state.render))));
+
+const enhance = compose(
+  withUserData,
+  nonOptimalStates([
+    { when: hasErrorCode, render: AuthError },
+    { when: hasNoUsers, render: NoUsersMessage }
+  ])
+);
+
+const UserList = enhance(({ users, error }) =>
+  <div className="UserList">
+    { users && users.map((user) => <User {...user} />) }
+  </div>
+);
+
+const App = () =>
+  <div className="App">
+    <UserList />
+  </div>;
+```
+by [@kindberg](https://github.com/timkindberg)
+
+For more great Recompose learning [watch @timkindberg's egghead.io course](https://egghead.io/courses/using-functional-patterns-in-react-using-recompose).
