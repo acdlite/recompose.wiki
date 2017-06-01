@@ -1,1 +1,0 @@
-<iframe src="https://embed.plnkr.co/github/timkindberg/egghead-recompose/master/01-Write-a-Higher-Order-Component-from-Scratch?show=jsx,preview" frameborder="0" width="100%" height="480px"></iframe>
