@@ -13,6 +13,7 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [Blendle](https://www.blendle.com) - Discover the world's best journalism
 * [CodeBrahma](https://codebrahma.com/) - Creating Premium web and mobile apps using React JS.
 * [Patreon](https://patreon.com/) - Membership platform for getting creators paid.
+* [Ataccama](https://www.ataccama.com/) - Collaborative data curation platform - metadata discovery, data quality, master data management.
 ### Projects
 
 * [revue](https://github.com/istarkov/revue) - Code presentation-review tool
