@@ -21,3 +21,4 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [NCI-GDC Portal UI](https://github.com/NCI-GDC/portal-ui) - Data portal for genomic data
 * [mcs-lite](https://github.com/MCS-Lite/mcs-lite) - An on-premises Internet of Things cloud platform, which can be quickly built and get started with.
 * [React-progressive-bg-image](https://github.com/evenchange4/react-progressive-bg-image): Medium style progressive background image for React.
+* [nextjs-redux-instagram](https://github.com/neighborhood999/nextjs-redux-instagram) - Building simple Instagram by next.js & redux-saga & recompose.
