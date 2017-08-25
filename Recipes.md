@@ -1,3 +1,7 @@
+### Contribute to this Page
+
+If you have a recipe to share, please [Add It](https://github.com/acdlite/recompose/wiki/Recipes/_edit). Just follow the styles and remember to add a table of contents entry.
+
 ### Table of Contents
 * [Write a Higher Order Component from Scratch](#write-a-higher-order-component-from-scratch)
 * [Mix HOC from Various Libraries](#mix-hoc-from-various-libraries)
