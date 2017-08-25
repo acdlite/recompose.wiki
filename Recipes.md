@@ -10,7 +10,8 @@ If you have a recipe to share, please [Add It](https://github.com/acdlite/recomp
 * [Create Specific Components Based on Generic Components](#create-specific-components-based-on-generic-components)
 * [Show a Spinner While a Component is Loading](#show-a-spinner-while-a-component-is-loading)
 * [Show Error Messages based on Non-Optimal States](#show-error-messages-based-on-non-optimal-states)
-* [Track state history for undo and redo functionality]()
+* [Track state history for undo and redo functionality](#track-state-history-for-undo-and-redo-functionality)
+
 ### Write a Higher Order Component from Scratch
 It's good to understand how to write your own HOC without recompose so you understand how Recompose can help reduce boilerplate. This example does not use Recompose to create two HOCs.
 [See it in Plunkr](https://plnkr.co/edit/tDgKaMwVJvhJFuEUuql1?p=preview)
