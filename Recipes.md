@@ -10,7 +10,7 @@ If you have a recipe to share, please [Add It](https://github.com/acdlite/recomp
 * [Create Specific Components Based on Generic Components](#create-specific-components-based-on-generic-components)
 * [Show a Spinner While a Component is Loading](#show-a-spinner-while-a-component-is-loading)
 * [Show Error Messages based on Non-Optimal States](#show-error-messages-based-on-non-optimal-states)
-
+* [Track state history for undo and redo functionality]()
 ### Write a Higher Order Component from Scratch
 It's good to understand how to write your own HOC without recompose so you understand how Recompose can help reduce boilerplate. This example does not use Recompose to create two HOCs.
 [See it in Plunkr](https://plnkr.co/edit/tDgKaMwVJvhJFuEUuql1?p=preview)
@@ -322,3 +322,82 @@ const App = () =>
 by [@kindberg](https://github.com/timkindberg)
 
 For more great Recompose learning [watch @timkindberg's egghead.io course](https://egghead.io/courses/using-functional-patterns-in-react-using-recompose).
+
+### Track state history for undo and redo functionality
+Here's an example of how to create a generic history thread hoc (for undo/redo) using recompose.  [See it in WebpackBin](https://www.webpackbin.com/bins/-KsP_sjABHMPt-h6JFeu)
+
+```javascript
+// HistoryDemo.jsx
+import React from 'react'
+// withHistory (made with recompose, see below)
+import withHistory from './withHistory'
+
+const HistoryDemo = ({
+  counter,
+  pushHistory,
+  undo,
+  redo,
+  index,
+  thread
+}) => (
+  <div>
+    <h1>HistoryDemo</h1>
+    <p><span>Count:</span><num>{counter}</num></p>
+    <button onClick={() => pushHistory({counter: counter + 1})}>increment</button>
+    <button onClick={() => pushHistory({counter: counter - 1})}>decrement</button>
+    <hr/>
+    <button disabled={index <= 0} onClick={undo}>Undo</button>
+    <button disabled={index >= thread.length-1} onClick={redo}>Redo</button>
+  </div>
+)
+
+const initialState = {
+  counter: 1
+}
+
+export default withHistory(initialState)(HistoryDemo);
+
+// withHistory.js
+// creating the hoc itself with recompose:
+import {
+  compose,
+  withStateHandlers
+} from 'recompose'
+
+export default (initialState) => withStateHandlers({ thread: [initialState], index: 0, ...initialState }, {
+  pushHistory: (state, props) => newState => _updateThread(state, newState),
+  go: (state, props) => i => _moveIndex(state, i),
+  forward: (state, props) => () => _moveIndex(state, 1),
+  backward: (state, props) => () => _moveIndex(state, -1),
+  undo: (state, props) => () => _moveIndex(state, -1),
+  redo: (state, props) => () => _moveIndex(state, 1)
+})
+
+function _updateThread (state, newState) {
+  const updateThread = [
+    ...state.thread.slice(0, state.index + 1),
+    newState
+  ];
+  const updateIndex = updateThread.length - 1
+  return {
+    index: updateIndex,
+    thread: updateThread,
+    ...updateThread[updateIndex]
+  }
+}
+
+function _moveIndex (state, moveBy) {
+  const targetIndex = clamp(state.index + moveBy, 0, state.thread.length - 1)
+  return {
+    index: targetIndex,
+    thread: state.thread,
+    ...state.thread[targetIndex]
+  }
+}
+
+function clamp(num, min, max) {
+  return num <= min ? min : num >= max ? max : num;
+}
+
+```
+by [@mattmcfarland](https://github.com/mattmcfarland)
