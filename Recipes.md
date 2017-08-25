@@ -1,6 +1,10 @@
 ### Table of Contents
 * [Write a Higher Order Component from Scratch](#write-a-higher-order-component-from-scratch)
 * [Mix HOC from Various Libraries](#mix-hoc-from-various-libraries)
+* [Reusable withToggle HOC](#reusable-withtoggle-hoc)
+* [Perform a Tranformation on a Prop Before the Component Receives it](#perform-a-tranformation-on-a-prop-before-the-component-receives-it)
+* [Create Specific Components Based on Generic Components](#create-specific-components-based-on-generic-components)
+* [Show a Spinner While a Component is Loading](#show-a-spinner-while-a-component-is-loading)
 
 ### Write a Higher Order Component from Scratch
 It's good to understand how to write your own HOC without recompose so you understand how Recompose can help reduce boilerplate. This example does not use Recompose to create two HOCs.
