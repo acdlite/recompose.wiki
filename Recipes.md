@@ -5,6 +5,7 @@
 * [Perform a Tranformation on a Prop Before the Component Receives it](#perform-a-tranformation-on-a-prop-before-the-component-receives-it)
 * [Create Specific Components Based on Generic Components](#create-specific-components-based-on-generic-components)
 * [Show a Spinner While a Component is Loading](#show-a-spinner-while-a-component-is-loading)
+* [Show Error Messages based on Non-Optimal States](#show-error-messages-based-on-non-optimal-states)
 
 ### Write a Higher Order Component from Scratch
 It's good to understand how to write your own HOC without recompose so you understand how Recompose can help reduce boilerplate. This example does not use Recompose to create two HOCs.
