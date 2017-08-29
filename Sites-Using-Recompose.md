@@ -16,6 +16,8 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [Ataccama](https://www.ataccama.com/) - Collaborative data curation platform - metadata discovery, data quality, master data management.
 * [Codelink.io](https://www.codelink.io) - Help startups build qualified web and mobile apps with React and Rails.
 * [bunz.com](https://bunz.com) - Declutter and trade items with your local community.
+* [Quri](https://quri.com) - Retail intelligence company that provides instant visibility into the performance of products and promotions in retail stores..
+
 ### Projects
 
 * [revue](https://github.com/istarkov/revue) - Code presentation-review tool
