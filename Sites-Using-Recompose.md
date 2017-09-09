@@ -17,6 +17,8 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [Codelink.io](https://www.codelink.io) - Help startups build qualified web and mobile apps with React and Rails.
 * [bunz.com](https://bunz.com) - Declutter and trade items with your local community.
 * [Quri](https://quri.com) - Retail intelligence company that provides instant visibility into the performance of products and promotions in retail stores..
+* [Signavio](https://signavio.com) - Leading provider of Business Transformation solutions,
+offering the smarter way to continuously translate between strategy and execution
 
 ### Projects
 
