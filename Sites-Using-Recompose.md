@@ -29,3 +29,4 @@ offering the smarter way to continuously translate between strategy and executio
 * [mcs-lite](https://github.com/MCS-Lite/mcs-lite) - An on-premises Internet of Things cloud platform, which can be quickly built and get started with.
 * [React-progressive-bg-image](https://github.com/evenchange4/react-progressive-bg-image): Medium style progressive background image for React.
 * [nextjs-redux-instagram](https://github.com/neighborhood999/nextjs-redux-instagram) - Building simple Instagram by next.js & redux-saga & recompose.
+* [react-gh-like-diff](https://github.com/neighborhood999/react-gh-like-diff) - Generate Github like comparison based on diff2html.
