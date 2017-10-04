@@ -21,6 +21,7 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [Signavio](https://signavio.com) - Leading provider of Business Transformation solutions,
 offering the smarter way to continuously translate between strategy and execution
 * [Webflow](https://webflow.com/) - Professional drag and drop tool built for designing websites using responsive web design best practices. The service allows businesses and freelance professionals to design and publish websites without any coding
+*[Indecision Digest](https://indecision.now.sh/) -A platform meant to bring together professionals and the youth together for career enlightenment 
 
 ### Projects
 
