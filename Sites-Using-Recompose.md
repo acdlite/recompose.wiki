@@ -1,6 +1,7 @@
 If you use Recompose, don't be shy – [edit this page!](https://github.com/acdlite/recompose/wiki/Sites-Using-Recompose/_edit)
 
 ### Organizations
+* [BrickFTP](https://brickftp.com) - BrickFTP is a robust, enterprise-ready, highly secure file server solution with many features.
 * [Dashbot.io](https://www.dashbot.io) - Actionable analytics for conversational bots.
 * [Megalytic](https://megalytic.com) - Faster, more insightful and better looking analytics reports.
 * [MediaTek Labs](https://labs.mediatek.com) - An IoT developer program that provides all the tools and resources to make your IoT and wearable idea a reality.
