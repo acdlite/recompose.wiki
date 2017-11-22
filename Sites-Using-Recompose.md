@@ -24,7 +24,7 @@ offering the smarter way to continuously translate between strategy and executio
 * [Webflow](https://webflow.com/) - Professional drag and drop tool built for designing websites using responsive web design best practices. The service allows businesses and freelance professionals to design and publish websites without any coding
 * [Indecision Digest](https://indecision.now.sh/) - A platform meant to bring together professionals and the youth together for career enlightenment 
 * [Small Improvements](http://small-improvements.com) - Performance Feedback That Helps Employees Grow and Succeed.
-* [Wix.com](https://www.wix.com/) - Do it yourself website builder. 
+* [Wix.com](https://www.wix.com/) - web development platform.
 
 ### Projects
 
