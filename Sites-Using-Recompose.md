@@ -25,6 +25,7 @@ offering the smarter way to continuously translate between strategy and executio
 * [Indecision Digest](https://indecision.now.sh/) - A platform meant to bring together professionals and the youth together for career enlightenment 
 * [Small Improvements](http://small-improvements.com) - Performance Feedback That Helps Employees Grow and Succeed.
 * [Wix.com](https://www.wix.com/) - web development platform.
+* [Life on Mars](https://lifeonmars.pt/) - Full-stack development and deployment of web and mobile apps. Team extensions. Infrastructure optimization. Blockchain. Agile software engineering. Peace of mind.
 
 ### Projects
 
