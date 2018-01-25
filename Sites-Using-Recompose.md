@@ -26,6 +26,7 @@ offering the smarter way to continuously translate between strategy and executio
 * [Small Improvements](http://small-improvements.com) - Performance Feedback That Helps Employees Grow and Succeed.
 * [Wix.com](https://www.wix.com/) - web development platform.
 * [Life on Mars](https://lifeonmars.pt/) - Full-stack development and deployment of web and mobile apps. Team extensions. Infrastructure optimization. Blockchain. Agile software engineering. Peace of mind.
+* [Booking.com](https://www.booking.com/) - Booking.com is a travel fare aggregator website. (used on internal projects only)
 
 ### Projects
 
