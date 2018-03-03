@@ -29,6 +29,7 @@ offering the smarter way to continuously translate between strategy and executio
 * [Booking.com](https://www.booking.com/) - Booking.com is a travel fare aggregator website. (used on internal projects only)
 * [Bigbinary.com](https://www.bigbinary.com/) - Bigbinary is a Ruby on Rails consulting firm.
 * [Appier](https://www.appier.com/) - Appier is a technology company which aims to provide AI platforms to help enterprises solve their most challenging business problems.
+* [Sapient](http://www.sapient.com/) - Sapient is a marketing and consulting company that provides business, marketing, and technology services to clients.
 
 ### Projects
 
