@@ -15,6 +15,7 @@ If you use Recompose, don't be shy – [edit this page!](https://github.com/acdl
 * [Blendle](https://www.blendle.com) - Discover the world's best journalism
 * [CodeBrahma](https://codebrahma.com/) - Creating Premium web and mobile apps using React JS.
 * [Patreon](https://patreon.com/) - Membership platform for getting creators paid.
+* [Restless Bandit](http://restlessbandit.com/) - Artificial intelligence to identify the most qualified candidates.
 * [Ataccama](https://www.ataccama.com/) - Collaborative data curation platform - metadata discovery, data quality, master data management.
 * [Codelink.io](https://www.codelink.io) - Help startups build qualified web and mobile apps with React and Rails.
 * [bunz.com](https://bunz.com) - Declutter and trade items with your local community.
