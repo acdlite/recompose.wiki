@@ -31,6 +31,7 @@ offering the smarter way to continuously translate between strategy and executio
 * [Bigbinary.com](https://www.bigbinary.com/) - Bigbinary is a Ruby on Rails consulting firm.
 * [Appier](https://www.appier.com/) - Appier is a technology company which aims to provide AI platforms to help enterprises solve their most challenging business problems.
 * [Sapient](http://www.sapient.com/) - Sapient is a marketing and consulting company that provides business, marketing, and technology services to clients.
+* [Rakuten US](https://www.rakuten.com) - Rakuten.com is a marketplace with a mission to deliver an outstanding shopping experience and offer a broad selection of products to discover and purchase. We empower retailers to build individual relationships and go the extra mile for their customers. We are located in California, USA and are a division of Rakuten Inc. 
 
 ### Projects
 
