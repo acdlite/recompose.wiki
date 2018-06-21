@@ -154,7 +154,7 @@ const withToggle = compose(
 ```
 by [@kindberg](https://github.com/timkindberg)
 
-### Perform a Tranformation on a Prop Before the Component Receives it
+### Perform a Transformation on a Prop Before the Component Receives it
 In this example we take a flexible and generic UserList component and we populate it with specific users three ways to form three specific components that will filter out only the users that the component is meant to show. [See it in Plunkr](https://plnkr.co/edit/Giqd78ddoHM1G3xpC7qU?p=preview)
 ```js
 const { Component } = React;
