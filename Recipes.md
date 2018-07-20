@@ -6,7 +6,7 @@ If you have a recipe to share, please [Add It](https://github.com/acdlite/recomp
 * [Write a Higher Order Component from Scratch](#write-a-higher-order-component-from-scratch)
 * [Mix HOC from Various Libraries](#mix-hoc-from-various-libraries)
 * [Reusable withToggle HOC](#reusable-withtoggle-hoc)
-* [Perform a Tranformation on a Prop Before the Component Receives it](#perform-a-tranformation-on-a-prop-before-the-component-receives-it)
+* [Perform a Transformation on a Prop Before the Component Receives it](#perform-a-transformation-on-a-prop-before-the-component-receives-it)
 * [Create Specific Components Based on Generic Components](#create-specific-components-based-on-generic-components)
 * [Show a Spinner While a Component is Loading](#show-a-spinner-while-a-component-is-loading)
 * [Show Error Messages based on Non-Optimal States](#show-error-messages-based-on-non-optimal-states)
