@@ -35,7 +35,7 @@ offering the smarter way to continuously translate between strategy and executio
 * [Rakuten US](https://www.rakuten.com) - Rakuten.com is a marketplace with a mission to deliver an outstanding shopping experience and offer a broad selection of products to discover and purchase. We empower retailers to build individual relationships and go the extra mile for their customers. We are located in California, USA and are a division of Rakuten Inc. 
 * [My Job Glasses](https://www.myjobglasses.com) - My Job Glasses helps students discover their true calling by letting them contact and meet professionals.
 * [GOST Group](https://gost-group.ru/en) -GOST Group implements all stages of the project from analytics and consulting to application development, software configuration and technical support.
-* [The Washington Post]- The Washington Post is a major American daily newspaper published in Washington, D.C.
+* [The Washington Post](https://www.washingtonpost.com/)- The Washington Post is a major American daily newspaper published in Washington, D.C.
 ### Projects
 
 * [revue](https://github.com/istarkov/revue) - Code presentation-review tool
