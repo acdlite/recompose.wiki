@@ -405,6 +405,7 @@ function clamp(num, min, max) {
 by [@mattmcfarland](https://github.com/mattmcfarland)
 
 ### Call backend API with fetcher
+When calling backend API, it's boring to handling loading status and errors. So this HOC can be useful to you. 
 ``` javascript
 import {
   compose,
@@ -520,4 +521,6 @@ const GithubApi = withFetcher(
 
 return <GithubApi />;
 ```
+[![Edit 72wjxylnjx](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/72wjxylnjx)
+
 by [@d8660091](https://github.com/d8660091)
