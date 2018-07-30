@@ -404,7 +404,7 @@ function clamp(num, min, max) {
 ```
 by [@mattmcfarland](https://github.com/mattmcfarland)
 
-### Track state history for undo and redo functionality
+### With fetcher
 ``` javascript
 import {
   compose,
