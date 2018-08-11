@@ -46,3 +46,4 @@ offering the smarter way to continuously translate between strategy and executio
 * [React-progressive-bg-image](https://github.com/evenchange4/react-progressive-bg-image): Medium style progressive background image for React.
 * [nextjs-redux-instagram](https://github.com/neighborhood999/nextjs-redux-instagram) - Building simple Instagram by next.js & redux-saga & recompose.
 * [react-gh-like-diff](https://github.com/neighborhood999/react-gh-like-diff) - Generate Github like comparison based on diff2html.
+* [nivo](https://github.com/plouc/nivo) - nivo provides a rich set of [dataviz components](http://nivo.rocks), built on top of the awesome d3 and Reactjs libraries
