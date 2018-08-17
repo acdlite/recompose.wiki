@@ -1,6 +1,7 @@
 If you use Recompose, don't be shy – [edit this page!](https://github.com/acdlite/recompose/wiki/Sites-Using-Recompose/_edit)
 
 ### Organizations
+* [Lifesize](http://www.lifesize.com/) - Video conferencing and meeting room solutions for the modern workplace
 * [Grupo Abraxas](http://www.grupoabraxas.com/) - We provide systemic intelligence to organizations
 * [Parsable](https://www.parsable.com) - The Connected Worker platform to execute and measure work for industrial companies.
 * [gitconnected](https://gitconnected.com) - The community for developers and software engineers.
