@@ -38,6 +38,7 @@ offering the smarter way to continuously translate between strategy and executio
 * [My Job Glasses](https://www.myjobglasses.com) - My Job Glasses helps students discover their true calling by letting them contact and meet professionals.
 * [GOST Group](https://gost-group.ru/en) -GOST Group implements all stages of the project from analytics and consulting to application development, software configuration and technical support.
 * [The Washington Post](https://www.washingtonpost.com/)- The Washington Post is a major American daily newspaper published in Washington, D.C.
+* [Collibra](https://www.collibra.com/) - Collibra provides a Data Governance Center platform to help companies dealing with their day to day data governance activities and get the full value out of their data.
 ### Projects
 
 * [revue](https://github.com/istarkov/revue) - Code presentation-review tool
