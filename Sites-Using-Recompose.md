@@ -41,6 +41,7 @@ offering the smarter way to continuously translate between strategy and executio
 * [The Washington Post](https://www.washingtonpost.com/)- The Washington Post is a major American daily newspaper published in Washington, D.C.
 * [Collibra](https://www.collibra.com/) - Collibra provides a Data Governance Center platform to help companies dealing with their day to day data governance activities and get the full value out of their data.
 * [RVshare](https://rvshare.com) - RV rental marketplace
+* [Startaê](https://startae.com/) - We design digital products.
 ### Projects
 
 * [revue](https://github.com/istarkov/revue) - Code presentation-review tool
