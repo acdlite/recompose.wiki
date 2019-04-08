@@ -43,6 +43,8 @@ offering the smarter way to continuously translate between strategy and executio
 * [RVshare](https://rvshare.com) - RV rental marketplace
 * [Startaê](https://startae.com/) - We design digital products.
 * [Comwatt](https://www.comwatt.com/en/) - Solar self-consumption for individual home
+* [Honestbee](https://www.honestbee.sg/) - Food and groceries marketplace
+
 ### Projects
 
 * [revue](https://github.com/istarkov/revue) - Code presentation-review tool
