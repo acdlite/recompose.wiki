@@ -44,7 +44,7 @@ offering the smarter way to continuously translate between strategy and executio
 * [Startaê](https://startae.com/) - We design digital products.
 * [Comwatt](https://www.comwatt.com/en/) - Solar self-consumption for individual home
 * [Honestbee](https://www.honestbee.sg/) - Food and groceries marketplace
-
+* [CofeApp](https://cofeapp.com/) - Online Coffee Marketplace
 ### Projects
 
 * [revue](https://github.com/istarkov/revue) - Code presentation-review tool
