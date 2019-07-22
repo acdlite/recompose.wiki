@@ -56,3 +56,4 @@ offering the smarter way to continuously translate between strategy and executio
 * [react-gh-like-diff](https://github.com/neighborhood999/react-gh-like-diff) - Generate Github like comparison based on diff2html.
 * [nivo](https://github.com/plouc/nivo) - nivo provides a rich set of [dataviz components](http://nivo.rocks), built on top of the awesome d3 and Reactjs libraries
 * [vscode-recompose-snippets](https://github.com/mklan/vscode-recompose-snippets) - recompose snippets for vscode
+* [Gamezop](https://www.gamezop.com) - Uses recompose to abstract away common functionalities using HOCs.
